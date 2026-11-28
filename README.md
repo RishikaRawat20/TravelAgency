@@ -2,7 +2,6 @@
 
 A responsive front-end travel agency project for showcasing popular destinations, tour packages, and a travel enquiry form.
 
-> This is a student project demonstration. Package prices and enquiry details are illustrative and do not represent a live booking service.
 
 ## Features
 
